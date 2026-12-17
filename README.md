@@ -15,7 +15,7 @@ The project simulates two security incidents within an isolated virtual network,
 Particular emphasis is placed on evidence-based analysis, service availability, firewall management, and cryptographic integrity verification.
 
 **Project completion:** December 2026  
-**Project type:** Guided personal cybersecurity lab  
+**Project type:**  personal cybersecurity lab  
 **Primary focus:** Blue Team / Security Operations / Incident Response
 
 ## Project Results
